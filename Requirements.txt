@@ -1,0 +1,9 @@
+pygame
+SpeechRecognition
+pyttsx3
+edge-tts
+gTTS
+openai
+selenium
+webdriver-manager
+pyaudio
